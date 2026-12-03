@@ -1,6 +1,6 @@
 # SocialPulse — Full-Stack Sentiment Analysis Dashboard
 
-A three-class sentiment classifier and interactive dashboard built with Python, scikit-learn, FastAPI and vanilla HTML/CSS/JavaScript. No external frontend libraries or paid APIs are required.
+A three-class sentiment classifier and interactive dashboard built with Python, scikit-learn, FastAPI and vanilla HTML/CSS/JavaScript. No external frontend libraries or paid APIs are required.  Full-stack machine learning application that classifies social media text as positive, negative, or neutral and presents predictions through an interactive web dashboard.
 
 ## Quick start (Windows PowerShell)
 
